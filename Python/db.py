@@ -6,7 +6,7 @@ def connection():
         conn = mysql.connector.connect(
             host = 'localhost',
             username = 'root',
-            password = 'XXXXX', # Your DataBase PassWord
+            password = 'XXXXX', # Your DataBase PassWord 
             database = 'user_management'
         )
         return conn
